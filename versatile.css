@@ -1,0 +1,297 @@
+body{
+	margin:0;
+	background-color:lightgrey;
+}
+h1{
+	color:blue;
+	font-size:26px;
+	font-weight:bold;
+	display:inline-block;
+	float:left;
+	margin:10px 300px 0 100px;
+}
+nav{
+	display:inline-block;
+	background-color:white;
+	width:100%;
+	padding:10px 0;
+}
+.navigation{
+	float:right;
+}
+.nav{
+	float:left;
+	color:grey;
+	font-size:17px;
+	font-weight:bold;
+	margin:15px 10px 0 10px;
+}
+.navp{
+	float:left;
+	color:grey;
+	font-size:17px;
+	font-weight:bold;
+	margin:15px 100px 0 10px;
+}
+.front{
+	background-color:deepskyblue;
+	color:white;
+	height:600px;
+	padding:4% 0 3% 0;
+	margin:0;
+	font-size:24px;
+}
+h2{
+	font-size:40px;
+}
+.info{
+	margin-left:200px;
+}
+.sec{
+	background-color:cyan;
+	width:250px;
+	float:left;
+	margin:30px 20px;
+	padding:20px;
+	border-radius:15px;
+}
+.t{
+	width:100%;
+	margin-left:34%;
+}
+.time{
+	float:left;
+	width:80px;
+	padding:1%;
+	background-color:cyan;
+	border-radius:10px;
+	margin:5px;
+}
+section{
+	margin:0;
+	background-color:lightgrey;
+}
+.display{
+	width:900px;
+}
+.about{
+	background-color:lightgrey;
+	padding:2%;
+}
+#about{
+	width:50%;
+	border-radius:35px;
+	background-color:white;
+	margin:0%;
+	padding:3% 3% 7% 3%;
+	height:700px;
+}
+.div{
+	width:35%;
+	height:30%;
+	float:left;
+	border:solid grey 2px;
+	padding:4%;
+	border-radius:15px;
+	margin:2%;
+}
+.i{
+	font-size:44px;
+	color:blue;
+	font-weight:bold;
+}
+.registration{
+	background-color:white;
+	border-radius:25px;
+	height:620px;
+	padding:1%;
+	width:70%;
+}
+.details{
+	float:left;
+	margin:1%;
+	padding:1%;
+}
+.details1{
+	float:left;
+	margin:1% 2% 1% 20%;
+	padding:1% 2% 1% 2%;
+	background-color:deepskyblue;
+	border-radius:20px;
+}
+.p_info{
+	float:left;
+	margin:2%;
+}
+.text_field{
+	border:solid lightgrey 1px;
+	height:30px;
+	width:380px;
+}
+.text_field_{
+	border:solid lightgrey 1px;
+	height:30px;
+	width:800px;
+}
+.line{
+	width:7px;
+	height:650px;
+	background-color:deepskyblue;
+}
+.dot{
+	margin-top:30px;
+	padding:10px;
+	background-color:deepskyblue;
+	border-radius:50%;
+}
+.event1{
+	border:solid grey 1px;
+	background-color:white;
+	margin-right:50px;
+	width:250px;
+	padding:10px;
+	float:right;
+	font-size:18px;
+}
+.event2{
+	border:solid grey 1px;
+	background-color:white;
+	margin-left:50px;
+	width:250px;
+	padding:10px;
+	float:left;
+	font-size:18px;
+}
+#prize{
+	height:500px;
+}
+.prize{
+	font-size:20px;
+	margin:1%;
+	height:200px;
+	width:180px;
+	padding:2%;
+	border:solid grey 1px;
+	border-radius:15px;
+	float:left;
+	background-color:white;
+}
+.prize1{
+	font-size:20px;
+	margin:1% 1% 1% 8%;
+	height:200px;
+	width:180px;
+	padding:2%;
+	border:solid orange 1px;
+	border-radius:15px;
+	float:left;
+	background-color:white;
+}
+.prize_{
+	font-size:20px;
+	margin:1%;
+	height:250px;
+	width:230px;
+	padding:2%;
+	border-radius:15px;
+	float:left;
+	border:solid grey 1px;
+	background-color:white;
+}
+.pz1{
+	background-color:yellow; 
+	padding:10%;
+	border-radius:50%;
+	font-size:40px;
+}
+.pz2{
+	background-color:grey; 
+	padding:9%; 
+	border-radius:50%;
+	font-size:40px;
+}
+.pz3{
+	background-color:red; 
+	padding:9%; 
+	border-radius:50%;
+	font-size:40px;
+}
+.pz4{
+	background-color:cyan; 
+	padding:10%; 
+	border-radius:50%;
+	font-size:40px;
+}
+.guidelines{
+	width:50%;
+	padding:2%;
+	margin-left:25%;
+	background-color:white;
+	border-radius:25px;
+}
+.float{
+	background-color:white;
+}
+.guide{
+	font-size:18px;
+	width:50%;
+	float:left;
+	background-color:white;
+	padding:1%;
+	margin-left:5%;
+}
+.notes{
+	font-size:17px;
+	width:38%;
+	background-color:white;
+	padding:0.5%;
+	float:left;
+}
+.payment{
+	background-color:lightblue;
+	border-radius:15px;
+	padding:1%;
+	margin:38% 1% 3% 1%;
+}
+.contact{
+	padding:1%;
+	background-color:lightgrey;
+	border-radius:15px;
+}
+footer{
+	color:white;
+}
+.f1{
+	background-color:deepskyblue;
+	margin:5% 0% 0 0;
+	height:200px;
+	padding:1% 4% 1% 4%;
+	column-count:3;
+	column-width:25%;
+	column-gap:5%;
+}
+.f2{
+	background-color:blue;
+	padding:5px;
+	margin:0%;
+}
+.f3{
+	background-color:grey;
+	padding:1%;
+	margin:0%;
+}
+.foot1{
+	float:left;
+	width:20%;
+	margin-left:10%;
+}
+.foot2{
+	float:left;
+	width:25%;
+	margin-left:5%;
+}
+.foot3{
+	float:left;
+	width:20%;
+	margin-left:5%;
+}
